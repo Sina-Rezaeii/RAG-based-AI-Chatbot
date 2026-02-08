@@ -1,0 +1,22 @@
+# secrets - never commit
+.env
+.env.local
+.env.*.local
+
+# local db
+chroma_db/
+
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+.eggs/
+
+# ide / os
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
